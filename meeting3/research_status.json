@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 14:42",
- "total": 113,
+ "updated": "2026-11-29 08:16",
+ "total": 119,
  "passed": 0,
  "shadow": 0,
  "median_delta": -0.48,
@@ -162,14 +162,14 @@
    "notes": 56.0
   },
   {
-   "name": "road_split8",
-   "rate": 33.958,
-   "delta": -0.036,
+   "name": "X_single_mid_8",
+   "rate": 34.006,
+   "delta": 0.012,
    "half": [
-    33.69,
-    33.73
+    34.38,
+    34.3
    ],
-   "year_wins": "0/0",
+   "year_wins": "11/25",
    "notes": 56.0
   }
  ],
@@ -178,14 +178,14 @@
   "F6": 15,
   "F3": 12,
   "F2": 6,
+  "single": 6,
   "span": 4,
   "sum": 4,
   "big": 4,
   "odd": 4,
   "prime": 4,
   "form": 4,
-  "pai": 4,
-  "shi": 4
+  "pai": 4
  },
  "baseline": 33.9943
 }
