@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """
 1126 算法每日预测（GitHub Actions 版，在仓库内运行）
 只负责：抓福彩官网开奖 → 算当日命中与次日预测 → 更新仓库根目录 index.html 的每日预测区块。
@@ -543,6 +543,73 @@ def build_section(draws, ledger=None):
         f'<td class="num">{_f}</td></tr>'
         for _n, _r, _c, _f in YU_LADDER)
 
+    # ── 1126-UPGRADE-1.0 升级层：把 130 条发现里唯一可执行的部分合成决策表 ──
+    # 每条数字都来自 8825 期实跑；选码本身一字未改（换码已被证伪，见 F127）。
+    _UP = {
+    "173": ("5 码 13459", "20 元", "-8.55 / 期", "全年 351 期只亏 3002 元；8 码要亏 18670 元"),
+    "255": ("5 码 13459", "20 元", "-3.31% / 年", "2000 元本金实测年化仍为负，只求少亏"),
+    "273": ("5 码 13459", "20 元", "-2.13% / 年", "同上；8 码在此档每期 -19.20 元"),
+    "300": ("5 码 13459", "20 元", "-0.36% / 年", "接近打平；8 码每期 -10.02 元"),
+    "333": ("6 码 134579", "40 元", "+10.17% / 年", "本金 2000 元、80 期口径，破产率 1.40%"),
+    "400": ("9 码 013456789", "168 元", "+135.46% / 年", "破产率 2.25%；400 元档极难兑现，仅安徽理论峰值"),
+    }
+    _up_rows = "".join(
+    '<tr%s><td class="num"><b>%s 元</b></td><td class="mono">%s</td><td class="num">%s</td>'
+    '<td class="num"><b>%s</b></td><td style="font-size:11.5px;color:#475569">%s</td></tr>'
+    % (' style="background:#f0fdf6"' if k in ("333", "400") else "", k, v[0], v[1], v[2], v[3])
+    for k, v in _UP.items()
+    )
+    upgrade_html = (
+    '<div class="card" style="border:2px solid #7c3aed">'
+    '<h3><span class="n">◆</span> 1126 升级版 · 按赔付档决定买几码（2026-11-30 合入）</h3>'
+    '<p style="margin:2px 0 10px;font-size:12.5px;color:#475569">'
+    '本节是本轮 130 条发现里<b>唯一能落地</b>的部分。<b>选码 01245689 一字未改</b>——'
+    '45 个 8 码集合在 2020+/2026/近 100 期三个窗口都是第 1 名；'
+    '逐年换码 33.81%、每 5 年换码 33.68%，都<b>低于</b>固定的 34.17%/34.09%（置换 p=0.29）。'
+    '真正要改的不是买什么码，是<b>买几码</b>和<b>什么档位才下手</b>。</p>'
+    '<table><thead><tr><th class="num">本期赔付</th><th>该买</th><th class="num">成本</th>'
+    '<th class="num">实测结果</th><th>依据</th></tr></thead><tbody>@@ROWS@@</tbody></table>'
+    '<div class="note" style="margin-top:10px;background:#faf5ff;border-left:3px solid #7c3aed">'
+    '<b>为什么低赔付档要缩到 5 码：</b>8 码 56 注成本 112 元，中 1 注只得 173 元，'
+    '要回本得命中 <b>64.74%</b>，而 8825 期历史最高的一年才 40.69%。'
+    '5 码 10 注成本 20 元，只需 11.56%，实际 6.62%，亏损压到 8 码的<b>六分之一</b>。'
+    '赔付越高、越值得把注数铺开——333 元档铺到 6 码、400 元档铺到 9 码，此时保本线降下来了。</div>'
+    '<h4 style="margin:14px 0 6px;font-size:13.5px">本金与注码（这两条是硬约束）</h4>'
+    '<table><thead><tr><th>项目</th><th>结论</th></tr></thead><tbody>'
+    '<tr><td><b>每期注码</b></td><td><b>本金 × 5.36%</b>（Kelly 最优比例）。本金 2000 元 → 每期 <b>107 元</b>，'
+    '与现行 112 元几乎一致，<b>说明现在的额度本身就是对的</b>，不用改。</td></tr>'
+    '<tr style="background:#fef2f2"><td><b>需要多少本金</b></td><td>'
+    '<b>5 万元以上</b>。用 50 个真实派奖窗（1725 期）跑实盘：'
+    '本金 2000 元在第 <b>2003 年</b>就破产、5000 元 2010 年、1 万元 2017 年、2 万元 2026 年，'
+    '只有 5 万元活到 2026 年（300 元档剩 29900 元）。'
+    '<b>2 万以下打不了长跑。</b></td></tr>'
+    '<tr><td><b>为什么以前算不破产</b></td><td>'
+    '之前的估算假设命中率永远保持 2026 年的 40.69%；但 2002–2019 年真实命中率只有 <b>32–33%</b>。'
+    '假设不成立，结论就反过来。</td></tr>'
+    '</tbody></table>'
+    '<h4 style="margin:14px 0 6px;font-size:13.5px">五条禁令（都是实跑买来的教训）</h4>'
+    '<table><thead><tr><th>禁止</th><th>实测代价</th></tr></thead><tbody>'
+    '<tr><td><b>倍投</b></td><td>升码方案单循环本金 66234 元、爆仓率 6.49%；'
+    '315 元档最终 <b>-135 万元</b>。更关键：连未中 7 期后下期命中率降到 <b>27.38%</b>，'
+    '连未中 8 期 <b>27.05%</b>——<b>连亏越多，下一期反而越差</b>，倍投方向是反的。</td></tr>'
+    '<tr><td><b>补组三/豹子</b></td><td>组三全包 90 注 180 元，每期 <b>-87.75 元</b>；'
+    '8 码+组三全包 292 元每期 <b>-140.94 元</b>，比纯 8 码每期多亏 88 元。'
+    '补组三要花 180 元只多覆盖 26.66% 的期，赔付 346 元盖不住成本。</td></tr>'
+    '<tr><td><b>换码 / 挑码集</b></td><td>45 个 8 码集合全期极差仅 1.72 个百分点；'
+    '真正走前的换码法全部更差（见上）。969 个选期组合校正后无一显著。</td></tr>'
+    '<tr><td><b>挑期跳过</b></td><td>组三+豹子占 27.71% 必挂，但形态不可预判：'
+    '上期是组六时本期仍是组六 72.37%，对基准 72.29% <b>只差 0.08 个百分点</b>。'
+    '跳期等于随机少买。</td></tr>'
+    '<tr><td><b>多期捆绑</b></td><td>N=5/10/20 期捆绑的每期盈亏恒为 <b>-53.19 元</b>，'
+    '与单期完全相同；只是把"至少中一次"的概率做高（10 期 97.89%），成本同比例翻倍。</td></tr>'
+    '</tbody></table>'
+    '<div class="note" style="margin-top:12px;margin-bottom:0;background:#fff7ed;'
+    'border-left:3px solid #ea580c"><b>一句话用法：</b>'
+    '码不变（01245689）→ 看本期赔付档定码数（低档缩 5 码控亏、333 元以上才铺开）→ '
+    '按本金 5.36% 下注 → 5 万以下本金不要打长跑 → 不倍投、不补组三、不换码、不跳期。</div>'
+    '</div>'
+    ).replace("@@ROWS@@", _up_rows)
+
     dissect_html = f'''<div class="card"><h3><span class="n">★</span> 今天为什么这样买 · 第 {nxt} 期</h3>
 
 <div class="note" style="margin:0 0 12px;background:#eff6ff;border-left:3px solid #2563eb;font-size:13px">
@@ -660,6 +727,7 @@ def build_section(draws, ledger=None):
 5 码 <b class="mono">{_ladder[5]}</b>（{100*LADDER_LONG[5]:.2f}% / {_wlab} {_r100c:.1f}%）为省成本档，按预算自行取舍。
 </div>
 </div>
+{upgrade_html}
 {dissect_html}
 <div class="card">
 <h3>{today} · 第 {last["issue"]} 期开奖结果</h3>
@@ -750,6 +818,13 @@ def main():
                + doc[navidx:])
     with io.open(HTML_PATH, "w", encoding="utf-8") as f:
         f.write(doc)
+    # 同步研究结论区块（只读 research_findings.json，不改任何选码逻辑）
+    try:
+        from research_sync import inject as _inject_research
+        _inject_research(HTML_PATH)
+        print("RESEARCH_SYNC: OK")
+    except Exception as e:
+        print(f"RESEARCH_SYNC_SKIP: {type(e).__name__}: {e}")
     last = draws[-1]
     print(f"OK 期号{last['issue']} 号码{last['nums']} {shape(last['nums'])} 命中={hit_z6(last['nums'])}")
 
