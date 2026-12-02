@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 16:59",
- "total": 130,
+ "updated": "2026-12-02 22:21",
+ "total": 136,
  "passed": 0,
  "shadow": 0,
  "median_delta": -0.54,
@@ -177,15 +177,15 @@
   "F1": 15,
   "F6": 15,
   "F3": 12,
+  "pair": 10,
   "single": 7,
-  "pair": 7,
+  "diff": 7,
   "F2": 6,
-  "diff": 6,
+  "gt": 5,
   "span": 4,
   "sum": 4,
   "big": 4,
-  "odd": 4,
-  "prime": 4
+  "odd": 4
  },
  "baseline": 33.9943
 }
