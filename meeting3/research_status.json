@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 01:42",
- "total": 141,
+ "updated": "2026-12-05 08:44",
+ "total": 147,
  "passed": 0,
  "shadow": 0,
  "median_delta": -0.54,
@@ -71,6 +71,17 @@
     34.99
    ],
    "year_wins": "0/0",
+   "notes": 56.0
+  },
+  {
+   "name": "X_diff_odd_span_8",
+   "rate": 34.3664,
+   "delta": 0.372,
+   "half": [
+    34.07,
+    34.83
+   ],
+   "year_wins": "13/25",
    "notes": 56.0
   },
   {
@@ -160,28 +171,17 @@
    ],
    "year_wins": "13/25",
    "notes": 56.0
-  },
-  {
-   "name": "F6_sum",
-   "rate": 34.018,
-   "delta": 0.024,
-   "half": [
-    33.87,
-    33.27
-   ],
-   "year_wins": "10/25",
-   "notes": 56.0
   }
  ],
  "families": {
   "F1": 15,
   "F6": 15,
   "F3": 12,
-  "pair": 10,
-  "single": 9,
-  "diff": 9,
+  "single": 12,
+  "pair": 11,
+  "diff": 10,
+  "gt": 7,
   "F2": 6,
-  "gt": 6,
   "span": 4,
   "sum": 4,
   "big": 4,
