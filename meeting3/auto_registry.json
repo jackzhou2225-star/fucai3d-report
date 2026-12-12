@@ -4318,5 +4318,149 @@
   "shadow": false,
   "fp": "ca54d2ad3cbc",
   "ts": "2026-12-11T16:02:15"
+ },
+ "40932ce43e23": {
+  "name": "X_diff_tail_prime_8",
+  "rate": 33.5495,
+  "delta": -0.445,
+  "avg_notes": 56.0,
+  "eff": 0.005991,
+  "half": [
+   33.46,
+   34.3
+  ],
+  "year_wins": "11/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "40932ce43e23",
+  "ts": "2026-12-12T15:19:46"
+ },
+ "18300b5c7257": {
+  "name": "X_pair_mid_road_8",
+  "rate": 33.7538,
+  "delta": -0.241,
+  "avg_notes": 56.0,
+  "eff": 0.006027,
+  "half": [
+   34.2,
+   33.48
+  ],
+  "year_wins": "7/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "18300b5c7257",
+  "ts": "2026-12-12T15:19:47"
+ },
+ "67f01a9c18ce": {
+  "name": "X_single_prime_56",
+  "rate": 24.3964,
+  "delta": -9.598,
+  "avg_notes": 56.0,
+  "eff": 0.004356,
+  "half": [
+   24.41,
+   23.87
+  ],
+  "year_wins": "0/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "67f01a9c18ce",
+  "ts": "2026-12-12T15:19:47"
+ },
+ "f6452069a9b7": {
+  "name": "X_pair_mid_mill_56",
+  "rate": 8.024,
+  "delta": -25.97,
+  "avg_notes": 56.0,
+  "eff": 0.001433,
+  "half": [
+   7.72,
+   8.28
+  ],
+  "year_wins": "0/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "f6452069a9b7",
+  "ts": "2026-12-12T15:19:47"
+ },
+ "2be76e687762": {
+  "name": "X_diff_odd_tail_56",
+  "rate": 13.5135,
+  "delta": -20.481,
+  "avg_notes": 56.0,
+  "eff": 0.002413,
+  "half": [
+   14.08,
+   12.96
+  ],
+  "year_wins": "0/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "2be76e687762",
+  "ts": "2026-12-12T15:19:48"
+ },
+ "0a24d475ff70": {
+  "name": "X_gt_mall_road_7",
+  "rate": 20.8048,
+  "delta": -13.189,
+  "avg_notes": 35.0,
+  "eff": 0.005944,
+  "half": [
+   21.47,
+   19.73
+  ],
+  "year_wins": "0/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "0a24d475ff70",
+  "ts": "2026-12-12T15:19:49"
  }
 }
