@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 12:03",
- "total": 206,
+ "updated": "2026-12-17 06:51",
+ "total": 212,
  "passed": 0,
  "shadow": 0,
  "median_delta": -0.61,
@@ -53,6 +53,28 @@
   },
   {
    "name": "X_diff_big_rep_8",
+   "rate": 34.4024,
+   "delta": 0.408,
+   "half": [
+    34.46,
+    33.38
+   ],
+   "year_wins": "12/25",
+   "notes": 56.0
+  },
+  {
+   "name": "X_single_road_8",
+   "rate": 34.4024,
+   "delta": 0.408,
+   "half": [
+    35.66,
+    32.43
+   ],
+   "year_wins": "10/25",
+   "notes": 56.0
+  },
+  {
+   "name": "X_diff_rep_big_8",
    "rate": 34.4024,
    "delta": 0.408,
    "half": [
@@ -149,35 +171,13 @@
    ],
    "year_wins": "10/25",
    "notes": 56.0
-  },
-  {
-   "name": "X_pair_pai_shi_8",
-   "rate": 34.1622,
-   "delta": 0.168,
-   "half": [
-    33.28,
-    34.65
-   ],
-   "year_wins": "12/25",
-   "notes": 56.0
-  },
-  {
-   "name": "X_gt_odd_rep_8",
-   "rate": 34.1261,
-   "delta": 0.132,
-   "half": [
-    34.36,
-    32.46
-   ],
-   "year_wins": "12/25",
-   "notes": 56.0
   }
  ],
  "families": {
-  "pair": 31,
-  "diff": 24,
-  "gt": 22,
-  "single": 22,
+  "pair": 32,
+  "diff": 27,
+  "gt": 23,
+  "single": 23,
   "F1": 15,
   "F6": 15,
   "F3": 12,
