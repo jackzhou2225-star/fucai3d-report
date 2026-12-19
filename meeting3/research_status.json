@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18 06:11",
- "total": 218,
+ "updated": "2026-12-19 05:54",
+ "total": 224,
  "passed": 0,
  "shadow": 0,
- "median_delta": -0.61,
+ "median_delta": -0.64,
  "max_delta": 0.64,
  "over_g6": 0,
  "top": [
@@ -174,8 +174,8 @@
   }
  ],
  "families": {
-  "pair": 33,
-  "diff": 30,
+  "pair": 35,
+  "diff": 34,
   "gt": 25,
   "single": 23,
   "F1": 15,
