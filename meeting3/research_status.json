@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21 06:49",
- "total": 231,
+ "updated": "2026-12-22 07:16",
+ "total": 235,
  "passed": 0,
  "shadow": 0,
- "median_delta": -0.66,
+ "median_delta": -0.64,
  "max_delta": 0.64,
  "over_g6": 0,
  "top": [
@@ -162,22 +162,22 @@
    "notes": 56.0
   },
   {
-   "name": "X_pair_mid_form_8",
-   "rate": 34.1742,
-   "delta": 0.18,
+   "name": "X_gt_prime_consec_56",
+   "rate": 34.1862,
+   "delta": 0.192,
    "half": [
-    34.38,
-    34.7
+    33.84,
+    34.78
    ],
-   "year_wins": "10/25",
+   "year_wins": "0/25",
    "notes": 56.0
   }
  ],
  "families": {
+  "pair": 37,
   "diff": 36,
-  "pair": 36,
+  "gt": 28,
   "single": 27,
-  "gt": 25,
   "F1": 15,
   "F6": 15,
   "F3": 12,
