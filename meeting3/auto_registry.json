@@ -5950,5 +5950,125 @@
   "shadow": false,
   "fp": "2f87baa82feb",
   "ts": "2026-12-25T07:21:26"
+ },
+ "c3973d941142": {
+  "name": "X_pair_odd_shi_7",
+  "rate": 20.997,
+  "delta": -12.997,
+  "avg_notes": 35.0,
+  "eff": 0.005999,
+  "half": [
+   20.83,
+   21.34
+  ],
+  "year_wins": "0/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "c3973d941142",
+  "ts": "2026-12-26T06:57:09"
+ },
+ "037d47f193df": {
+  "name": "X_gt_big_prime_8",
+  "rate": 34.6186,
+  "delta": 0.624,
+  "avg_notes": 56.0,
+  "eff": 0.006182,
+  "half": [
+   34.41,
+   34.53
+  ],
+  "year_wins": "16/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": true,
+   "G4": true,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "037d47f193df",
+  "ts": "2026-12-26T06:57:09"
+ },
+ "df3811914bca": {
+  "name": "X_gt_sum_road_56",
+  "rate": 33.8258,
+  "delta": -0.168,
+  "avg_notes": 56.0,
+  "eff": 0.00604,
+  "half": [
+   33.67,
+   34.19
+  ],
+  "year_wins": "14/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "df3811914bca",
+  "ts": "2026-12-26T06:57:10"
+ },
+ "285830a64a4a": {
+  "name": "X_gt_mill_span_56",
+  "rate": 29.1051,
+  "delta": -4.889,
+  "avg_notes": 56.0,
+  "eff": 0.005197,
+  "half": [
+   29.58,
+   29.49
+  ],
+  "year_wins": "0/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "285830a64a4a",
+  "ts": "2026-12-26T06:57:11"
+ },
+ "476e08e2694d": {
+  "name": "X_single_big_8",
+  "rate": 33.9339,
+  "delta": -0.06,
+  "avg_notes": 56.0,
+  "eff": 0.00606,
+  "half": [
+   34.2,
+   33.02
+  ],
+  "year_wins": "11/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "476e08e2694d",
+  "ts": "2026-12-26T06:57:11"
  }
 }

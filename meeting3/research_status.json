@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25 07:21",
- "total": 248,
+ "updated": "2026-12-26 06:57",
+ "total": 253,
  "passed": 0,
  "shadow": 0,
  "median_delta": -0.61,
@@ -16,6 +16,17 @@
     32.58
    ],
    "year_wins": "0/0",
+   "notes": 56.0
+  },
+  {
+   "name": "X_gt_big_prime_8",
+   "rate": 34.6186,
+   "delta": 0.624,
+   "half": [
+    34.41,
+    34.53
+   ],
+   "year_wins": "16/25",
    "notes": 56.0
   },
   {
@@ -160,24 +171,13 @@
    ],
    "year_wins": "12/25",
    "notes": 56.0
-  },
-  {
-   "name": "X_gt_prime_consec_56",
-   "rate": 34.1862,
-   "delta": 0.192,
-   "half": [
-    33.84,
-    34.78
-   ],
-   "year_wins": "0/25",
-   "notes": 56.0
   }
  ],
  "families": {
-  "pair": 42,
+  "pair": 43,
   "diff": 40,
-  "gt": 31,
-  "single": 28,
+  "gt": 34,
+  "single": 29,
   "F1": 15,
   "F6": 15,
   "F3": 12,
