@@ -6070,5 +6070,101 @@
   "shadow": false,
   "fp": "476e08e2694d",
   "ts": "2026-12-26T06:57:11"
+ },
+ "8bbd381f92db": {
+  "name": "X_gt_ge_mid_8",
+  "rate": 33.8619,
+  "delta": -0.132,
+  "avg_notes": 56.0,
+  "eff": 0.006047,
+  "half": [
+   33.9,
+   33.22
+  ],
+  "year_wins": "11/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "8bbd381f92db",
+  "ts": "2026-12-27T06:49:20"
+ },
+ "c6c65b3994b9": {
+  "name": "X_pair_tail_pai_8",
+  "rate": 34.2222,
+  "delta": 0.228,
+  "avg_notes": 56.0,
+  "eff": 0.006111,
+  "half": [
+   34.1,
+   33.58
+  ],
+  "year_wins": "12/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": true,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "c6c65b3994b9",
+  "ts": "2026-12-27T06:49:21"
+ },
+ "b7ccd40b0aba": {
+  "name": "X_gt_odd_form_8",
+  "rate": 33.9459,
+  "delta": -0.048,
+  "avg_notes": 56.0,
+  "eff": 0.006062,
+  "half": [
+   33.67,
+   33.55
+  ],
+  "year_wins": "12/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "b7ccd40b0aba",
+  "ts": "2026-12-27T06:49:22"
+ },
+ "c49b77afd73b": {
+  "name": "X_gt_road_mall_56",
+  "rate": 33.8498,
+  "delta": -0.144,
+  "avg_notes": 56.0,
+  "eff": 0.006045,
+  "half": [
+   33.67,
+   34.07
+  ],
+  "year_wins": "12/25",
+  "gates": {
+   "G1": true,
+   "G2": false,
+   "G3": false,
+   "G4": false,
+   "G5": false,
+   "G6": false
+  },
+  "pass": false,
+  "shadow": false,
+  "fp": "c49b77afd73b",
+  "ts": "2026-12-27T06:49:23"
  }
 }
